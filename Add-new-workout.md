@@ -8,3 +8,8 @@ The add workout function allows you to add workout title, loads (kg) and number 
 ![image](https://user-images.githubusercontent.com/97239900/210260239-4a681b55-5d2e-4d89-8559-3aaddea2b75f.png)
 
 You must fill in all the fields , If you left the fields empty , it will shows the error and the bracket of the empty fields will turn into red color
+
+After you submit the workout , you will see the workout that you added on the left side of the home page
+![image](https://user-images.githubusercontent.com/97239900/210260514-4854ec12-0b8a-4263-97f2-a1e8832b71bc.png)
+
+it will show all the informations including the upload time.
